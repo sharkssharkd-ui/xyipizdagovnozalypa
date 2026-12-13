@@ -1,5 +1,5 @@
 # Vesperia
 
-Готовый сайт сервера Vesperia 26.3. Для локального просмотра скачайте `index.html` и откройте его в браузере. Установка не нужна.
+Готовый сайт сервера Vesperia 26.3. [Скачать сайт в ZIP](https://github.com/sharkssharkd-ui/xyipizdagovnozalypa/archive/refs/heads/main.zip). Распакуйте архив и откройте index.html в браузере.
 
 Магазин работает в режиме предпросмотра, оплата отключена.
